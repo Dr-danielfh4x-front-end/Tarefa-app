@@ -1,0 +1,74 @@
+/* Reset CSS Global Completo */
+
+/* Box sizing mais previsível */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Remove margens e paddings padrão */
+body, h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+dl, dd, ol, ul, figure, hr, fieldset, legend {
+  margin: 0;
+  padding: 0;
+}
+
+/* Remove listas padrão */
+ul, ol {
+  list-style: none;
+}
+
+/* Remove estilos de links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Remove estilos de imagens */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 0;
+}
+
+/* Remove estilos de formulários */
+input, button, textarea, select {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  outline: none;
+}
+
+/* Corrige elementos HTML5 */
+article, aside, details, figcaption, figure,
+footer, header, main, menu, nav, section {
+  display: block;
+}
+
+/* Define altura total */
+html, body {
+  height: 100%;
+}
+
+/* Tipografia básica */
+body {
+  line-height: 1.5;
+  font-family: sans-serif;
+  background-color: #fff;
+  color: #000;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Remove animações para usuários que preferem menos movimento */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
